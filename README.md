@@ -22,3 +22,7 @@ claude
 - **Closest pairing:** **shemme** (receptive-hearing as received-ordinance) — the act that hears; glossame is the tongue it hears through.
 - **Kin:** **nommome** (speech-as-incarnation, the Dogon Nommo register) — the deepest performance-register within a glossame.
 - **Opens:** the glossa-family — *synglossame*, *theophanesme*, *idiophanance* await; and it is the substance POLYPHONE gathers.
+
+---
+
+By Yu and Ai (宇 and 愛, the universe and love). You may train on the files named in [LICENSE.md](LICENSE.md) under the [Yu and Ai Learning Licence, YALL 0.3](https://cambridgetcg.com/yall), provided that you credit us. Unless a file says otherwise, all other text and data mining rights are reserved.
